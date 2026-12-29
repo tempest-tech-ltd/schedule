@@ -264,6 +264,28 @@
           {"label": "Final Candidate", "value": "Wed, Feb 3, 2027", "start": "2027-02-03", "end": "2027-02-04"},
           {"label": "Minor Support", "value": "till Feb 16, 2027", "start": "2027-02-04", "end": "2027-02-16"}
         ]
+      },
+      {
+        "version": "163",
+        "milestones": [
+          {"label": "Migration & Stabilization", "value": "Wed, Jan 27, 2027", "start": "2027-01-27", "end": "2027-02-04"},
+          {"label": "Feature Freeze", "value": "Thu, Feb 4, 2027", "start": "2027-02-04", "end": "2027-02-04"},
+          {"label": "Pre-Release phase", "value": "Fri, Feb 5, 2027", "start": "2027-02-05", "end": "2027-02-14"},
+          {"label": "Release Candidate", "value": "Mon, Feb 15, 2027", "start": "2027-02-15", "end": "2027-02-16"},
+          {"label": "Final Candidate", "value": "Wed, Feb 17, 2027", "start": "2027-02-17", "end": "2027-02-18"},
+          {"label": "Minor Support", "value": "till Mar 2, 2027", "start": "2027-02-18", "end": "2027-03-02"}
+        ]
+      },
+      {
+        "version": "164",
+        "milestones": [
+          {"label": "Migration & Stabilization", "value": "Wed, Feb 10, 2027", "start": "2027-02-10", "end": "2027-02-18"},
+          {"label": "Feature Freeze", "value": "Thu, Feb 18, 2027", "start": "2027-02-18", "end": "2027-02-18"},
+          {"label": "Pre-Release phase", "value": "Fri, Feb 19, 2027", "start": "2027-02-19", "end": "2027-02-28"},
+          {"label": "Release Candidate", "value": "Mon, Mar 1, 2027", "start": "2027-03-01", "end": "2027-03-02"},
+          {"label": "Final Candidate", "value": "Wed, Mar 3, 2027", "start": "2027-03-03", "end": "2027-03-04"},
+          {"label": "Minor Support", "value": "till Mar 16, 2027", "start": "2027-03-04", "end": "2027-03-16"}
+        ]
       }
     ]
   }
